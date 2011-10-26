@@ -2,8 +2,8 @@
 
 Android alarm application. This uses music files in SD card as alarm sound.
 
-![Japanese screen shot](https://github.com/mamewotoko/MacBluetooth/raw/master/Hello/doc/alarm_ja.png)
-![english screen shot](https://github.com/mamewotoko/MacBluetooth/raw/master/Hello/doc/alarm_en.png)
+![Japanese screen shot](https://github.com/mamewotoko/malarm/raw/master/doc/alarm_ja.png)
+![english screen shot](https://github.com/mamewotoko/malarm/raw/master/doc/alarm_en.png)
 
 When you press alarm button,
 
