@@ -1,4 +1,4 @@
-# Malarm - Alarm using your play list and more.
+# Malarm - Good-morning with your favorite tunes
 
 Android alarm application. This uses music files in SD card as alarm sound.  
 When you press alarm button,
