@@ -11,5 +11,5 @@ When you press alarm button,
 ![Preference](https://github.com/mamewotoko/malarm/raw/master/doc/malarm_pref.png)
 
 ***
-Takashi Masuyama <mamewotoko@gmail.com>  
+Takashi Masuyama < mamewotoko@gmail.com >  
 http://www002.upp.so-net.ne.jp/mamewo/
