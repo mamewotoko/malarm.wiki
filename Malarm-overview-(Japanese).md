@@ -1,4 +1,4 @@
-# Malarm - Good-morning with your favorite tunes
+# まらーむ - Good-morning with your favorite tunes
 ## 概要
 Androidのアラームアプリケーションです。 アラームの音はSDカードに入った音楽ファイルを使います。プレイリストを(現状Javaで..)定義して鳴らすことができます。  
 アラームONボタンを押したときに
