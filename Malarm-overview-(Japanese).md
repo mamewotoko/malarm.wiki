@@ -12,7 +12,7 @@ Androidのアラームアプリケーションです。 アラームの音はSD�
 ![Preference](https://github.com/mamewotoko/malarm/raw/master/doc/malarm_pref.png)
 
 ## 注意
-現状、Playlist.java を作成してプレイリストを構築出来るようにする必要があります。サンプル(Playlist_tmpl.java)があります。
+現状、Playlist.java を作成してプレイリストを構築出来るようにする必要があります。サンプル [Playlist_tmpl.java](https://github.com/mamewotoko/malarm/raw/master/Playlist_tmpl.java) があります。
 
 ***
 Takashi Masuyama < mamewotoko@gmail.com >  
