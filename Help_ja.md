@@ -13,8 +13,8 @@
      07 Go my way.m4a
      #EXTINF:291,新しいラプソディー - 井上陽水
      1-17 新しいラプソディー.m4a
-     #EXTINF:205,心のファンファーレ - 奥井亜紀
-     02 心のファンファーレ.m4a
+     #EXTINF:205,道 - 宇多田ヒカル
+     02 道.m4a
 
 ## アラームのセット方法
 ![メイン画面](https://github.com/mamewotoko/malarm/raw/master/doc/malarm_screen.png)
@@ -25,6 +25,6 @@
 ## ヒント
 - タイムピッカーを長押しすると音声で時刻を指定出来ます。
 
-***
+----
 増山隆 < mamewotoko@gmail.com >  
-http://www002.upp.so-net.ne.jp/mamewo/
+http://mamewo.ddo.jp/
